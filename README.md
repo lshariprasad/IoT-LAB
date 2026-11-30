@@ -27,57 +27,57 @@ The goal is to bridge the gap between **hardware and software integration** usin
 
 ## 🔹 ESP32-Based Projects
 
-| S.No | Project Name | Description | Technologies Used | Last Updated |
-|------|--------------|------------|-------------------|--------------|
-| 1 | ESP32 - Staff Project (Switching On/Off) | IoT-based device control system to remotely switch electrical appliances ON or OFF using ESP32. | ESP32, Embedded C++, IoT | 3 Months Ago |
-| 2 | ESP32 - Voice Command | Voice-controlled automation system using ESP32 for smart device control. | ESP32, Embedded C++, Voice Integration | 5 Months Ago |
-| 3 | ESP32 - 2 LEDs | Basic ESP32 project demonstrating LED control and GPIO handling. | ESP32, Embedded C++ | 6 Months Ago |
-| 4 | ESP32 Attendance System | RFID-based smart attendance system using ESP32 for automated student/staff tracking. | ESP32, RFID, Embedded Systems | 7 Months Ago |
-| 5 | ESP32 - Battery Health | Real-time battery health monitoring system using ESP32 to track voltage, current, and charge levels. | ESP32, Sensors, Embedded C++ | 3 Months Ago |
-| 6 | ESP32 - Smart Health Monitor | Comprehensive health monitoring system using ESP32 to track vital parameters and display real-time data. | ESP32, Sensors, IoT, Embedded C++ | 4 Months Ago |
-| 7 | Plant Watering System (ESP32) | Smart irrigation system that automatically waters plants based on soil moisture levels. | ESP32, IoT, Soil Moisture Sensor | 5 Months Ago |
-| 8 | Wi-Fi Extension Using ESP8266 | Wi-Fi range extension and repeater system built using ESP8266 module. | ESP8266, Wi-Fi, Embedded C++ | 2 Months Ago |
+| S.No | Project Name | Description | Technologies Used |
+|------|--------------|------------|-------------------|
+| 1 | ESP32 - Staff Project (Switching On/Off) | IoT-based device control system to remotely switch electrical appliances ON or OFF using ESP32. | ESP32, Embedded C++, IoT |
+| 2 | ESP32 - Voice Command | Voice-controlled automation system using ESP32 for smart device control. | ESP32, Embedded C++, Voice Integration |
+| 3 | ESP32 - 2 LEDs | Basic ESP32 project demonstrating LED control and GPIO handling. | ESP32, Embedded C++ |
+| 4 | ESP32 Attendance System | RFID-based smart attendance system using ESP32 for automated student/staff tracking. | ESP32, RFID, Embedded Systems |
+| 5 | ESP32 - Battery Health | Real-time battery health monitoring system using ESP32 to track voltage, current, and charge levels. | ESP32, Sensors, Embedded C++ |
+| 6 | ESP32 - Smart Health Monitor | Comprehensive health monitoring system using ESP32 to track vital parameters and display real-time data. | ESP32, Sensors, IoT, Embedded C++ |
+| 7 | Plant Watering System (ESP32) | Smart irrigation system that automatically waters plants based on soil moisture levels. | ESP32, IoT, Soil Moisture Sensor |
+| 8 | Wi-Fi Extension Using ESP8266 | Wi-Fi range extension and repeater system built using ESP8266 module. | ESP8266, Wi-Fi, Embedded C++ |
 
 ---
 
 ## 🔹 Arduino-Based Projects
 
-| S.No | Project Name | Description | Technologies Used | Last Updated |
-|------|--------------|------------|-------------------|--------------|
-| 9 | RADAR with Arduino | Ultrasonic sensor-based RADAR system for object detection and distance measurement with visual display. | Arduino, Ultrasonic Sensor, Servo Motor, Processing | 6 Months Ago |
-| 10 | 4x4x4 LED Cube | 3D LED cube display project creating stunning visual patterns and animations using 64 LEDs. | Arduino, LED Matrix, Embedded C++ | 2 Months Ago |
-| 11 | Health Monitoring System (Arduino) | Real-time health monitoring system measuring vital parameters like heart rate, temperature using Arduino. | Arduino, Sensors, Embedded C++ | 5 Months Ago |
-| 12 | Motor Project | DC Motor control project demonstrating speed and direction control using motor drivers. | Arduino, Motor Driver, PWM | 2 Months Ago |
-| 13 | Transmission Line Project | Monitoring and fault detection system for transmission lines using Arduino-based sensors. | Arduino, Current/Voltage Sensors, Embedded C++ | 4 Months Ago |
+| S.No | Project Name | Description | Technologies Used |
+|------|--------------|------------|-------------------|
+| 9 | RADAR with Arduino | Ultrasonic sensor-based RADAR system for object detection and distance measurement with visual display. | Arduino, Ultrasonic Sensor, Servo Motor, Processing |
+| 10 | 4x4x4 LED Cube | 3D LED cube display project creating stunning visual patterns and animations using 64 LEDs. | Arduino, LED Matrix, Embedded C++ |
+| 11 | Health Monitoring System (Arduino) | Real-time health monitoring system measuring vital parameters like heart rate, temperature using Arduino. | Arduino, Sensors, Embedded C++ |
+| 12 | Motor Project | DC Motor control project demonstrating speed and direction control using motor drivers. | Arduino, Motor Driver, PWM |
+| 13 | Transmission Line Project | Monitoring and fault detection system for transmission lines using Arduino-based sensors. | Arduino, Current/Voltage Sensors, Embedded C++ |
 
 ---
 
 ## 🔹 Robotics Projects
 
-| S.No | Project Name | Description | Technologies Used | Last Updated |
-|------|--------------|------------|-------------------|--------------|
-| 14 | Vector1 - Waste Robot | Autonomous waste collection robot designed for smart waste management and environmental cleaning. | Arduino, Motors, Sensors, Embedded C++ | 2 Months Ago |
-| 15 | Human Following Robot | Robot that detects and follows humans using ultrasonic/IR sensors for autonomous movement. | Arduino, IR/Ultrasonic Sensors, Motor Driver | 3 Months Ago |
-| 16 | Robotic Code for Arduino Uno | General-purpose robotic control code for Arduino Uno-based robot platforms. | Arduino Uno, Embedded C++, Motor Control | 2 Months Ago |
+| S.No | Project Name | Description | Technologies Used |
+|------|--------------|------------|-------------------|
+| 14 | Vector1 - Waste Robot | Autonomous waste collection robot designed for smart waste management and environmental cleaning. | Arduino, Motors, Sensors, Embedded C++ |
+| 15 | Human Following Robot | Robot that detects and follows humans using ultrasonic/IR sensors for autonomous movement. | Arduino, IR/Ultrasonic Sensors, Motor Driver |
+| 16 | Robotic Code for Arduino Uno | General-purpose robotic control code for Arduino Uno-based robot platforms. | Arduino Uno, Embedded C++, Motor Control |
 
 ---
 
 ## 🔹 IoT, Automation & Smart Systems
 
-| S.No | Project Name | Description | Technologies Used | Last Updated |
-|------|--------------|------------|-------------------|--------------|
-| 17 | Smart Home Devices | Web-based smart home control system integrated with microcontrollers for appliance automation. | Arduino/ESP32, HTML, CSS, JavaScript, IoT | 7 Months Ago |
-| 18 | Smart Kitchen System | IoT-enabled smart kitchen system for automated appliance control and monitoring. | Arduino/ESP32, Sensors, IoT | 3 Months Ago |
-| 19 | Auto Door Open | Automatic door opening system using PIR/IR sensors for contactless entry. | Arduino, PIR Sensor, Servo Motor | 3 Days Ago |
-| 20 | Server Project | Server-based IoT project for data logging and remote device management. | ESP32/Arduino, Server, IoT | 1 Minute Ago |
+| S.No | Project Name | Description | Technologies Used |
+|------|--------------|------------|-------------------|
+| 17 | Smart Home Devices | Web-based smart home control system integrated with microcontrollers for appliance automation. | Arduino/ESP32, HTML, CSS, JavaScript, IoT |
+| 18 | Smart Kitchen System | IoT-enabled smart kitchen system for automated appliance control and monitoring. | Arduino/ESP32, Sensors, IoT |
+| 19 | Auto Door Open | Automatic door opening system using PIR/IR sensors for contactless entry. | Arduino, PIR Sensor, Servo Motor |
+| 20 | Server Project | Server-based IoT project for data logging and remote device management. | ESP32/Arduino, Server, IoT |
 
 ---
 
 ## 🔹 Biomedical & Specialized Projects
 
-| S.No | Project Name | Description | Technologies Used | Last Updated |
-|------|--------------|------------|-------------------|--------------|
-| 21 | Bio Medical Product | Biomedical device project for patient monitoring and health parameter measurement. | Arduino/ESP32, Biomedical Sensors, Embedded C++ | 2 Months Ago |
+| S.No | Project Name | Description | Technologies Used |
+|------|--------------|------------|-------------------|
+| 21 | Bio Medical Product | Biomedical device project for patient monitoring and health parameter measurement. | Arduino/ESP32, Biomedical Sensors, Embedded C++ |
 | 22 | Jammer Project | Signal jammer project (educational purpose) demonstrating RF signal interruption concepts. | Arduino, RF Module, Embedded C++ | 2 Weeks Ago |
 
 ---
