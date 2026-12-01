@@ -78,7 +78,7 @@ The goal is to bridge the gap between **hardware and software integration** usin
 | S.No | Project Name | Description | Technologies Used |
 |------|--------------|------------|-------------------|
 | 21 | Bio Medical Product | Biomedical device project for patient monitoring and health parameter measurement. | Arduino/ESP32, Biomedical Sensors, Embedded C++ |
-| 22 | Jammer Project | Signal jammer project (educational purpose) demonstrating RF signal interruption concepts. | Arduino, RF Module, Embedded C++ | 2 Weeks Ago |
+| 22 | Jammer Project | Signal jammer project (educational purpose) demonstrating RF signal interruption concepts. | Arduino, RF Module, Embedded C++ |
 
 ---
 
