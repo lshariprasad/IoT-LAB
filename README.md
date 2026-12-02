@@ -7,7 +7,7 @@
 
 ## 📖 Overview
 
-**IoT LAB** is a curated collection of **22+ real-world IoT and Embedded Systems projects** built using **Arduino Uno, ESP32, and ESP8266**.
+**IoT LAB** is a curated collection of **22+ documented IoT and embedded-systems project entries** using **Arduino Uno, ESP32, and ESP8266**.
 
 This repository focuses on hands-on learning through practical implementations in:
 
@@ -20,6 +20,10 @@ This repository focuses on hands-on learning through practical implementations i
 - 📡 Wi-Fi & Communication Systems
 
 The goal is to bridge the gap between **hardware and software integration** using structured, real-time applications.
+
+**Project-status note:** this repository is an index of prototypes, demonstrations, coursework and learning exercises. Completion and hardware-validation status vary by project; the README does not claim that every entry has been independently tested or deployed. Check the selected folder, sketch comments and any project-specific notes before reproducing a build.
+
+**RF safety note:** the `Jammer Project` entry is retained as an educational documentation item only. Do not construct, transmit with or operate signal-jamming equipment without explicit legal authorisation; follow the applicable spectrum rules.
 
 ---
 
@@ -84,7 +88,7 @@ The goal is to bridge the gap between **hardware and software integration** usin
 
 # 🚀 Key Features
 
-- ✅ 22+ Real-world IoT & Embedded System applications
+- ✅ 22+ documented IoT and embedded-systems project entries
 - ✅ Arduino Uno, ESP32 & ESP8266 based implementations
 - ✅ Sensor interfacing & actuator control
 - ✅ RFID, Ultrasonic, IR, PIR, Biomedical sensor integration
