@@ -1,3 +1,5 @@
+> **Prototype notice:** This is an educational monitoring prototype, not a certified medical device. Sensor readings may be inaccurate and must not be used for diagnosis, treatment, triage or clinical decisions.
+
 # 🏥 SmartHealth Monitor — ESP32 Patient Monitoring System
 
 ---
@@ -6,9 +8,13 @@
 
 **SmartHealth Monitor** is a real-time patient health monitoring system built entirely on the **ESP32 microcontroller**. It measures heart rate (BPM), blood oxygen saturation (SpO₂), and detects whether a mask is being worn using a time-of-flight distance sensor.
 
+> **Supersession notice:** The next two legacy statements are retained for historical continuity only. Their “hospital-grade” and clinic/patient-care implications are withdrawn. This is an educational prototype, not a certified medical device or a clinical decision tool; use it only for non-clinical demonstration.
+
 All vitals are displayed on a local **OLED screen** and streamed live to a **hospital-grade web dashboard** accessible from any device on the same Wi-Fi network — no internet required.
 
 A **buzzer alarm** triggers automatically when the mask is removed, making this ideal for clinic waiting rooms, isolation wards, or personal health tracking.
+
+
 
 ---
 
